@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="logo-mark.png">
+<title>Thưởng LP</title>
+<meta name="claude:search" content="Trang web thương hiệu cá nhân của một nhà lãnh đạo doanh nghiệp thiết bị văn phòng: giới thiệu bản thân, triết lý làm việc, cách phục vụ khách hàng và liên hệ. Người xem đọc hồ sơ, xem quy trình dịch vụ và để lại cách liên lạc. Giao diện trắng đen với mảng đỏ cam lớn và tranh minh họa khu công nghiệp. Còn gọi là trang hồ sơ cá nhân, personal brand website, landing page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Be+Vietnam+Pro:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: a leader's personal site for factory clients, partners, recruits
+   IDEA a service work order (phiếu công tác) from the copier trade: ruled fields, stamped numbers, a route of jobs
+   PICTURE dawn scene of an industrial park with a big multifunction copier printing his motto
+   COLOUR white ground, near-black ink, vermilion as the one solid mass, warm grey support; night on #120d0b
+   TYPE Barlow Condensed 800 display + Be Vietnam Pro text (both carry Vietnamese)
+   LAYOUT laptop: title band left, scene right bleeding off the edge; phone: title, scene, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#15110f,#f4eee9);--soft:light-dark(#5d5551,#b8aca4);--line:light-dark(#e3dcd7,#3a2e29);--red:light-dark(#e31c26,#ff5c62);--green:light-dark(#1a9a46,#5cd27a);--redink:light-dark(#ffffff,#1a0c07);--tint:light-dark(#f1f8ee,#13201a);--sky1:light-dark(#ffe1d4,#3a1a10);--sky2:light-dark(#fff8f4,#1a110d);--far:light-dark(#f2c9b8,#4a2a1f);--mid:light-dark(#2b2320,#d9cbc2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;margin:0}
+h1{font-size:clamp(46px,7vw,84px)}
+h2{font-size:clamp(32px,4vw,48px);margin-bottom:18px}
+h3{font-size:24px;font-weight:600}
+p{margin:0 0 12px}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:12px max(5vw,16px,env(safe-area-inset-right,0px)) 12px max(5vw,16px,env(safe-area-inset-left,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{font:800 24px "Barlow Condensed",sans-serif;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo img{width:34px;height:34px;display:block}
+.flogo{display:flex;align-items:center;gap:16px}
+.flogo img{width:110px;height:auto;background:#fff;border-radius:12px;padding:6px}
+nav ul{display:flex;gap:clamp(12px,2vw,28px);list-style:none;margin:0;padding:0;font-size:15px;flex-wrap:wrap}
+nav ul a{text-decoration:none;color:var(--soft)}
+nav ul a:hover{color:var(--ink)}
+.hero{display:grid;gap:32px;padding-bottom:0}
+.hero .role{font-weight:600;color:var(--green);font-size:18px;margin:14px 0 10px}
+.hero .lead{font-size:19px;max-width:34em;color:var(--soft)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--red);border-color:var(--red);color:var(--redink)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.fig{position:relative;min-height:360px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.portrait{display:flex;align-items:center;gap:14px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+.portrait img{flex:none;width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid var(--red)}
+.side{display:grid;gap:20px;align-self:start}
+.side figure{margin:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:end}
+.side figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block}
+.side figcaption{font:600 22px/1.2 "Barlow Condensed",sans-serif;border-left:4px solid var(--green);padding-left:12px}
+.side figcaption small{display:block;font:400 14px/1.45 "Be Vietnam Pro",sans-serif;color:var(--soft);margin-top:6px}
+@media(min-width:900px){.hero{grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch}.hero .fig{min-height:520px;margin-right:calc(-1*max(5vw,16px))}}
+.redband{background:var(--red);color:var(--redink)}
+.greenband{background:light-dark(#1a9a46,#14692f);color:#fff}
+.redband .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:20px 32px}
+.stat b{display:block;font:800 clamp(40px,5vw,60px)/1 "Barlow Condensed",sans-serif}
+.stat span{font-size:15px;opacity:.9}
+.two{display:grid;gap:clamp(24px,4vw,64px)}
+@media(min-width:820px){.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.about p{font-size:17px;max-width:36em}
+.dna{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;align-self:start}
+.dna div{background:var(--bg);padding:20px 18px}
+.dna b{font:800 28px/1 "Barlow Condensed",sans-serif;display:block;margin-bottom:6px}
+.dna small{font-size:14px;color:var(--soft);line-height:1.45;display:block}
+@media(max-width:520px){.dna{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tint{background:var(--tint)}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15em),1fr));gap:20px}
+.pillar{border-top:4px solid var(--ink);padding-top:16px}
+.pillar .n{font:800 52px/1 "Barlow Condensed",sans-serif;color:var(--green)}
+.pillar p{color:var(--soft);font-size:15px}
+.work{align-items:center}
+.work figure{margin:0}
+.work img{width:100%;height:auto;display:block;border-radius:18px}
+.work figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.route{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative}
+.route::before{content:"";position:absolute;left:10%;right:10%;top:27px;height:6px;background:var(--green);border-radius:3px}
+.route li{position:relative;text-align:center;padding:0 8px}
+.route .stop{width:60px;height:60px;margin:0 auto 14px;border-radius:50%;background:var(--bg);border:6px solid var(--green);display:grid;place-items:center;font:800 22px "Barlow Condensed",sans-serif;position:relative}
+.route li:last-child .stop{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.route b{display:block;font-size:17px;margin-bottom:4px}
+.route small{display:block;color:var(--soft);font-size:14px;line-height:1.45}
+@media(max-width:760px){.route{grid-template-columns:1fr;gap:18px}.route::before{left:27px;right:auto;top:10px;bottom:10px;width:6px;height:auto}.route li{display:grid;grid-template-columns:60px 1fr;gap:16px;text-align:left;padding:0}.route .stop{margin:0}}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17em),1fr));gap:16px;margin-top:8px}
+.svc div{border:1px solid var(--line);border-radius:14px;padding:20px}
+.svc svg{width:40px;height:40px;margin-bottom:10px}
+.svc p{color:var(--soft);font-size:15px;margin:0}
+.partner{margin:0 0 24px}
+.partner img{width:100%;height:auto;min-height:180px;object-fit:cover;border-radius:18px;display:block}
+.partner figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16em),1fr));gap:20px}
+.who div{background:var(--bg);border-radius:14px;padding:24px}
+.who ul{margin:10px 0 0;padding-left:18px;color:var(--soft);font-size:15px}
+.who li{margin-bottom:6px}
+.team{display:grid;gap:clamp(20px,3vw,48px);align-items:center}
+.team figure{margin:0;border-radius:18px;overflow:hidden;background:var(--tint)}
+.team img{display:block;width:100%;height:auto}
+.team p{font-size:17px;color:var(--soft)}
+.team .mini{margin-top:18px;border-radius:14px}
+.team .mini img{border-radius:14px}
+.team .mini figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+@media(min-width:900px){.team{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}}
+.quote{font:600 clamp(28px,3.6vw,44px)/1.15 "Barlow Condensed",sans-serif;max-width:22em}
+.contact{display:grid;gap:12px;font-size:17px}
+.contact div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.contact dt{color:var(--soft)}
+.contact dd{margin:0;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft);padding-bottom:88px!important}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.music{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:8;display:flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;background:var(--ink);color:var(--bg);box-shadow:0 6px 18px rgba(0,0,0,.18);max-width:calc(100vw - 32px)}
+.music button{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--red);color:var(--redink);display:grid;place-items:center;cursor:pointer}
+.music button:focus-visible{outline:3px solid var(--bg);outline-offset:2px}
+.music .t{font-size:14px;line-height:1.25;white-space:nowrap}
+.music .t small{display:block;font-size:12.5px;opacity:.7}
+.music .bar{height:3px;background:color-mix(in srgb,var(--bg) 25%,transparent);border-radius:2px;margin-top:4px;overflow:hidden}
+.music .bar i{display:block;height:100%;width:0;background:var(--green)}
+@media(max-width:480px){.music .t small{display:none}}
+@media(prefers-reduced-motion:no-preference){.sheet{animation:feed 3.2s ease-out .4s both}}
+@keyframes feed{from{transform:translateY(-120px)}to{transform:none}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top"><img src="logo-mark.png" alt="Logo LP" width="34" height="34">Thưởng LP</a>
+  <ul><li><a href="#ve-toi">Về tôi</a></li><li><a href="#doi-ngu">Đội ngũ</a></li><li><a href="#cach-lam">Cách làm việc</a></li><li><a href="#lp">LP Vĩnh Phúc</a></li><li><a href="#lien-he">Liên hệ</a></li></ul>
+</div></nav>
+
+<section class="band" id="top"><div class="wrap hero">
+  <div>
+    <h1>Nguyễn Văn Thưởng</h1>
+    <p class="role">Người sáng lập &amp; điều hành LP Vĩnh Phúc</p>
+    <p class="lead">Tôi giúp nhà máy và doanh nghiệp trong các khu công nghiệp Vĩnh Phúc, Phú Thọ có hệ thống in ấn chạy ổn định, chi phí rõ ràng và luôn có người đến ngay khi máy gặp sự cố.</p>
+    <div class="btns"><a class="btn main" href="#lien-he">Trao đổi với tôi</a><a class="btn" href="#cach-lam">Xem cách tôi làm việc</a></div>
+    <div class="portrait"><img src="chan-dung-mat.jpg" alt="Chân dung Nguyễn Văn Thưởng" width="84" height="84"><div><b style="color:var(--ink)">Thưởng LP</b><br>Điềm đạm khi tư vấn, xắn tay khi máy dừng.</div></div>
+  </div>
+  <div class="fig" id="scene" role="img" aria-label="Minh họa khu công nghiệp lúc bình minh, phía trước là máy photocopy lớn đang in ra trang giấy"></div>
+</div></section>
+
+<section class="band redband"><div class="wrap">
+  <div class="stat"><b>B2B</b><span>Trọng tâm: nhà máy FDI, SME, cơ quan</span></div>
+  <div class="stat"><b>2 tỉnh</b><span>Vĩnh Phúc, Phú Thọ và lân cận</span></div>
+  <div class="stat"><b>10</b><span>nhân sự, kỹ thuật làm cả máy photo lẫn máy tính</span></div>
+  <div class="stat"><b>T2–T7</b><span>làm việc cả thứ Bảy, sẵn sàng tăng ca khi khách cần</span></div>
+</div></section>
+
+<section class="band" id="doi-ngu"><div class="wrap team">
+  <figure><img src="doi-ngu.jpg" alt="Đội ngũ LP Vĩnh Phúc trong áo đồng phục đỏ tại văn phòng công ty" width="972" height="664"></figure>
+  <div>
+    <h2>Một đội, một áo, một trách nhiệm</h2>
+    <p>Đội ngũ nhỏ nhưng đa năng: kỹ thuật làm được cả máy photocopy lẫn máy tính, kế toán theo sát công nợ, và tôi trực tiếp gặp khách hàng.</p>
+    <p>Khi máy của khách gặp sự cố, người đến xử lý là người trong ảnh này, không phải một đơn vị thuê ngoài.</p>
+    <figure class="mini"><img src="dong-doi.jpg" alt="Nguyễn Văn Thưởng và một đồng nghiệp trẻ trong áo Lộc Phát màu xanh" width="1000" height="412" loading="lazy"><figcaption>Ngoài giờ làm, anh em vẫn là một đội.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="ve-toi"><div class="wrap two">
+  <div class="about">
+    <h2>Một người bán hàng vẫn giữ thói quen của người kỹ thuật</h2>
+    <p>Tôi xây dựng LP Vĩnh Phúc từ chính công việc cho thuê và bảo trì máy in tại các khu công nghiệp. Tôi vừa điều hành công ty, vừa trực tiếp gặp khách hàng, nên hiểu rõ một chiếc máy dừng giữa ca sản xuất gây phiền toái thế nào cho phòng hành chính và kế toán.</p>
+    <p>Với tôi, khách hàng không cần thêm một chiếc máy. Họ cần in ấn trở thành việc không phải bận tâm: chi phí cố định, vận hành đều, có người chịu trách nhiệm.</p>
+    <p>Tôi quản trị bằng số liệu, giao việc rõ ràng và làm cùng anh em kỹ thuật khi cần.</p>
+  </div>
+  <div class="side">
+  <figure><img src="chan-dung.jpg" alt="Nguyễn Văn Thưởng mặc vest xám" width="420" height="560"><figcaption>“Khách hàng cần một người chịu trách nhiệm, không chỉ một chiếc máy.”<small>Nguyễn Văn Thưởng, người sáng lập LP Vĩnh Phúc</small></figcaption></figure>
+  <div class="dna">
+    <div><b>Thực chiến</b><small>Quyết định từ hiện trường, không từ bàn giấy</small></div>
+    <div><b>Kỷ luật</b><small>Đúng lịch bảo trì, đúng cam kết</small></div>
+    <div><b>Đổi mới</b><small>Dùng công nghệ để quản lý và phục vụ nhanh hơn</small></div>
+    <div><b>Chính trực</b><small>Báo giá rõ, nói thật về lỗi và chi phí</small></div>
+    <div><b>Quyết liệt</b><small>Sự cố được xử lý đến cùng</small></div>
+    <div><b>Cầu thị</b><small>Lắng nghe góp ý để làm tốt hơn</small></div>
+  </div>
+  </div>
+</div></section>
+
+<section class="band tint"><div class="wrap">
+  <h2>Bốn điều tôi giữ khi điều hành</h2>
+  <div class="pillars">
+    <div class="pillar"><div class="n">1</div><h3>Hiệu quả thực chất</h3><p>Đo bằng thời gian máy chạy và tiền khách tiết kiệm được, không bằng lời hứa.</p></div>
+    <div class="pillar"><div class="n">2</div><h3>Khách hàng là trọng tâm</h3><p>Mọi quy trình bắt đầu từ câu hỏi: khách có đỡ việc hơn không?</p></div>
+    <div class="pillar"><div class="n">3</div><h3>Con người là nền tảng</h3><p>Đội nhỏ nhưng đa năng, được tin tưởng và được đào tạo.</p></div>
+    <div class="pillar"><div class="n">4</div><h3>Dữ liệu dẫn dắt</h3><p>Doanh thu, công nợ, lịch bảo trì đều có số để quyết định.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="cach-lam"><div class="wrap">
+  <div class="two work">
+  <div>
+  <h2>Tôi đồng hành cùng một nhà máy như thế nào</h2>
+  <p style="color:var(--soft);max-width:40em;font-size:17px">Từ buổi khảo sát đầu tiên đến cuộc gọi báo lỗi lúc cuối ca, khách làm việc với cùng một đội và một người chịu trách nhiệm.</p>
+  <p style="color:var(--soft);max-width:40em;font-size:17px">Không chỉ máy in: chúng tôi còn lắp máy chiếu, kéo cáp mạng, cài đặt phòng họp để văn phòng nhà máy sẵn sàng làm việc.</p>
+  </div>
+  <figure><img src="lap-dat.jpg" alt="Kỹ thuật LP Vĩnh Phúc lắp đặt và cân chỉnh máy chiếu trong phòng họp" width="1000" height="792" loading="lazy"><figcaption>Lắp đặt, cân chỉnh máy chiếu phòng họp tại nhà máy khách hàng</figcaption></figure>
+  </div>
+  <ol class="route">
+    <li><div class="stop">1</div><div><b>Khảo sát</b><small>Đếm máy, đo lượng in thực tế từng bộ phận</small></div></li>
+    <li><div class="stop">2</div><div><b>Đề xuất</b><small>Mua, thuê hay thuê bao, so sánh bằng số</small></div></li>
+    <li><div class="stop">3</div><div><b>Lắp đặt</b><small>Cài đặt, kết nối mạng, hướng dẫn người dùng</small></div></li>
+    <li><div class="stop">4</div><div><b>Bảo trì</b><small>Định kỳ, thay vật tư trước khi hỏng</small></div></li>
+    <li><div class="stop">5</div><div><b>Xử lý sự cố</b><small>Nhận báo lỗi, điều kỹ thuật đến tận nơi</small></div></li>
+  </ol>
+</div></section>
+
+<section class="band tint" id="lp"><div class="wrap">
+  <h2>LP Vĩnh Phúc làm gì</h2>
+  <div class="svc">
+    <div><svg viewBox="0 0 40 40"><rect x="6" y="14" width="28" height="16" rx="3" fill="var(--ink)"/><rect x="11" y="6" width="18" height="9" fill="var(--red)"/><rect x="11" y="26" width="18" height="9" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/></svg><h3>Cho thuê photocopy, máy in</h3><p>Máy lớn nhỏ theo nhu cầu, phí theo tháng hoặc theo bản in.</p></div>
+    <div><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="13" fill="none" stroke="var(--ink)" stroke-width="4"/><path d="M20 4v8M20 28v8M4 20h8M28 20h8" stroke="var(--red)" stroke-width="4"/></svg><h3>Kỹ thuật &amp; bảo trì</h3><p>Sửa chữa, bảo trì định kỳ, cung cấp mực và linh kiện.</p></div>
+    <div><svg viewBox="0 0 40 40"><rect x="5" y="8" width="30" height="20" rx="2" fill="var(--ink)"/><rect x="9" y="12" width="22" height="12" fill="var(--red)"/><rect x="14" y="30" width="12" height="3" fill="var(--ink)"/></svg><h3>Thiết bị CNTT &amp; văn phòng</h3><p>Máy tính, camera, thiết bị PCCC, phụ kiện, văn phòng phẩm.</p></div>
+    <div><svg viewBox="0 0 40 40"><rect x="7" y="24" width="6" height="10" fill="var(--ink)"/><rect x="17" y="16" width="6" height="18" fill="var(--ink)"/><rect x="27" y="8" width="6" height="26" fill="var(--red)"/></svg><h3>Tối ưu chi phí in</h3><p>Rà soát hệ thống, gom máy, quản lý lượng in theo phòng ban.</p></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Trang này dành cho ai</h2>
+  <figure class="partner"><img src="doi-tac.jpg" alt="Nguyễn Văn Thưởng tiếp đối tác từ Hà Nội bên hồ lúc chập tối" width="1100" height="302" loading="lazy"><figcaption>Tiếp đối tác từ Hà Nội: làm việc nghiêm túc, quan hệ chân thành.</figcaption></figure>
+  <div class="who" style="--bg:var(--tint)">
+    <div><h3>Khách hàng doanh nghiệp</h3><ul><li>Một đầu mối cho toàn bộ máy in, photocopy</li><li>Chi phí dự đoán được mỗi tháng</li><li>Kỹ thuật có mặt nhanh trong khu công nghiệp</li></ul></div>
+    <div><h3>Đối tác &amp; nhà cung cấp</h3><ul><li>Kênh phân phối thực tế tại Vĩnh Phúc, Phú Thọ</li><li>Thanh toán, công nợ minh bạch</li><li>Hợp tác dài hạn, rõ trách nhiệm</li></ul></div>
+    <div><h3>Ứng viên</h3><ul><li>Được học cả máy photo lẫn máy tính</li><li>Làm việc trực tiếp với người điều hành</li><li>Đánh giá bằng kết quả công việc</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band greenband" style="display:block"><div class="wrap" style="display:block">
+  <p class="quote">“Tôi không chỉ bán máy. Tôi nhận trách nhiệm để việc in ấn của khách hàng không bao giờ làm chậm nhà máy.”</p>
+</div></section>
+
+<section class="band" id="lien-he"><div class="wrap two">
+  <div>
+    <h2>Hẹn một buổi khảo sát</h2>
+    <p style="font-size:17px;color:var(--soft);max-width:30em">Nếu nhà máy của anh chị đang tốn nhiều cho in ấn hoặc máy hay dừng, hãy nhắn cho tôi. Tôi sẽ cùng kỹ thuật xuống tận nơi xem trước khi báo giá.</p>
+    <div class="btns"><a class="btn main" href="tel:0985836655">Gọi 0985 836 655</a><a class="btn" href="mailto:thanhthuongcpt@gmail.com">Gửi email</a></div>
+  </div>
+  <dl class="contact">
+    <div><dt>Zalo</dt><dd>Thưởng Lộc Phát</dd></div>
+    <div><dt>Điện thoại</dt><dd><a href="tel:0985836655" style="text-decoration:none;font-weight:600">0985 836 655</a></dd></div>
+    <div><dt>Email</dt><dd>thanhthuongcpt@gmail.com</dd></div>
+    <div><dt>Địa chỉ</dt><dd>TL310, Tân Sơn, xã Bình Tuyền, tỉnh Phú Thọ (KCN Bá Thiện 1)</dd></div>
+  </dl>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="wrap">
+  <span class="flogo"><img src="logo-lpvp.png" alt="LP Vinh Phuc, Thương hiệu chọn niềm tin" width="110" height="104"><span>© 2026 Nguyễn Văn Thưởng · LP Vĩnh Phúc<br>Thương hiệu chọn niềm tin</span></span><span>0985 836 655 · thanhthuongcpt@gmail.com</span>
+</div></footer>
+
+<div class="music" id="music">
+  <button id="playBtn" aria-label="Phát bài hát"><svg width="18" height="18" viewBox="0 0 18 18" id="playIco"><path d="M4 2l12 7-12 7z" fill="currentColor"/></svg></button>
+  <div class="t">Niệm xưa<small>Bài hát Lộc Phát Vĩnh Phúc</small><div class="bar"><i id="musicBar"></i></div></div>
+</div>
+
+<script>
+{
+const au=new Audio('bai-hat.mp3');au.preload='none';
+const pb=document.getElementById('playBtn'),pi=document.getElementById('playIco'),mb=document.getElementById('musicBar');
+const PLAY='<path d="M4 2l12 7-12 7z" fill="currentColor"/>',PAUSE='<rect x="3" y="2" width="4" height="14" fill="currentColor"/><rect x="11" y="2" width="4" height="14" fill="currentColor"/>';
+pb.addEventListener('click',()=>{if(au.paused){au.play().catch(()=>{})}else{au.pause()}});
+au.addEventListener('play',()=>{pi.innerHTML=PAUSE;pb.setAttribute('aria-label','Tạm dừng')});
+au.addEventListener('pause',()=>{pi.innerHTML=PLAY;pb.setAttribute('aria-label','Phát bài hát')});
+au.addEventListener('timeupdate',()=>{if(au.duration)mb.style.width=(au.currentTime/au.duration*100)+'%'});
+}
+{
+const box=document.getElementById('scene');
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+function draw(){
+  const W=box.clientWidth,H=box.clientHeight;seed=7;
+  const g=H*0.86;
+  let far='';for(let x=-20;x<W;x+=60+rnd()*50){const h=40+rnd()*70,w=50+rnd()*60;far+=`<rect x="${x}" y="${g-h-30}" width="${w}" height="${h+30}" fill="var(--far)"/>`}
+  let mid='';let x=10;
+  while(x<W){const w=110+rnd()*90,h=70+rnd()*60,y=g-h;
+    mid+=`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="var(--mid)"/>`;
+    for(let k=0;k<w-20;k+=26)mid+=`<path d="M${x+k} ${y} l13 -14 l13 14z" fill="var(--mid)"/>`;
+    for(let k=14;k<w-16;k+=22)mid+=`<rect x="${x+k}" y="${y+18}" width="10" height="7" fill="var(--sky1)" opacity=".75"/>`;
+    if(rnd()>.45){const cx=x+w*.75;mid+=`<rect x="${cx}" y="${y-60}" width="12" height="60" fill="var(--mid)"/><circle cx="${cx+8}" cy="${y-74}" r="10" fill="var(--far)"/><circle cx="${cx+22}" cy="${y-88}" r="13" fill="var(--far)" opacity=".7"/>`}
+    x+=w+30+rnd()*40}
+  const s=Math.min(W*0.55,H*0.62,360),mx=W*0.52-s/2,my=g-s*0.9;
+  const copier=`<g transform="translate(${mx} ${my}) scale(${s/300})">
+    <ellipse cx="150" cy="272" rx="160" ry="14" fill="var(--ink)" opacity=".18"/>
+    <rect x="20" y="120" width="260" height="150" rx="10" fill="var(--ink)"/>
+    <rect x="20" y="120" width="260" height="10" fill="var(--soft)" opacity=".5"/>
+    <rect x="40" y="170" width="220" height="16" rx="3" fill="var(--soft)" opacity=".45"/>
+    <rect x="40" y="200" width="220" height="16" rx="3" fill="var(--soft)" opacity=".45"/>
+    <rect x="40" y="230" width="220" height="16" rx="3" fill="var(--soft)" opacity=".45"/>
+    <rect x="10" y="74" width="280" height="50" rx="8" fill="var(--red)"/>
+    <rect x="200" y="86" width="64" height="26" rx="4" fill="var(--ink)"/><circle cx="214" cy="99" r="5" fill="#7dffb0"/>
+    <rect x="30" y="58" width="200" height="20" rx="4" fill="var(--mid)"/>
+    <g class="sheet"><rect x="60" y="-40" width="140" height="104" fill="#fffdfb" stroke="var(--line)"/>
+    <text x="74" y="-10" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="20" fill="#15110f">VẬN HÀNH ỔN ĐỊNH</text>
+    <text x="74" y="14" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="20" fill="#ff4a1c">CHI PHÍ RÕ RÀNG</text>
+    <rect x="74" y="28" width="96" height="5" fill="#d8cfca"/><rect x="74" y="40" width="70" height="5" fill="#d8cfca"/></g>
+  </g>`;
+  const tx=mx+s*1.02,ty=g;
+  const tech=`<g transform="translate(${tx} ${ty}) scale(${s/300})">
+    <rect x="0" y="-150" width="44" height="80" rx="18" fill="var(--red)"/>
+    <rect x="4" y="-74" width="16" height="74" rx="6" fill="var(--mid)"/><rect x="24" y="-74" width="16" height="74" rx="6" fill="var(--mid)"/>
+    <circle cx="22" cy="-172" r="20" fill="#e8b48f"/><path d="M2 -176 a20 20 0 0 1 40 0z" fill="var(--ink)"/>
+    <rect x="-34" y="-128" width="40" height="14" rx="7" fill="var(--red)" transform="rotate(-18 6 -121)"/>
+    <rect x="-48" y="-60" width="40" height="28" rx="4" fill="var(--ink)"/><rect x="-36" y="-68" width="16" height="10" rx="3" fill="none" stroke="var(--ink)" stroke-width="4"/>
+  </g>`;
+  box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" fill="url(#sky)" rx="${W>700?0:18}"/>
+  <circle cx="${W*0.2}" cy="${H*0.3}" r="${Math.min(W,H)*0.13}" fill="var(--red)" opacity=".9"/>
+  ${far}${mid}
+  <rect x="0" y="${g}" width="${W}" height="${H-g}" fill="var(--ink)" opacity=".92"/>
+  <path d="M0 ${g+ (H-g)/2} H${W}" stroke="var(--red)" stroke-width="3" stroke-dasharray="22 16"/>
+  ${copier}${W>440?tech:''}
+  </svg>`;
+}
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>
